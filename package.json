@@ -1,0 +1,52 @@
+{
+  "name": "painminer",
+  "version": "0.1.0",
+  "description": "Zero-API-fee local CLI for mining real customer pain points and SaaS/OSS opportunities from Hacker News, Reddit, and GitHub.",
+  "type": "module",
+  "bin": {
+    "painminer": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "prepublishOnly": "bun run build && bun test"
+  },
+  "keywords": [
+    "market-research",
+    "reddit",
+    "hackernews",
+    "saas",
+    "pain-points",
+    "cli",
+    "ai-agents",
+    "skill"
+  ],
+  "author": "Vidit Jain <viditjain180@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/viditjain25/painminer.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
